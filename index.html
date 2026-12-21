@@ -3,37 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profil Saya</title>
+    <title>Leo Irawaldi — Profil & Portofolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <header>
-            <div class="profile-pic"></div> <!-- Bisa ganti dengan tag <img> -->
+            <div class="profile-pic" role="img" aria-label="Foto profil Leo Irawaldi"></div>
             <h1>Leo Irawaldi</h1>
-            <p><Web>Developer</Web> | Web Enthusiast</p>
+            <p class="role"><span>Web Developer</span> | Systems &amp; Data Enthusiast</p>
+            <p class="status">Terbuka untuk proyek web, sistem informasi, dan kolaborasi</p>
+
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+            </div>
         </header>
 
         <section id="bio">
             <h2>Tentang Saya</h2>
-            <p style="text-align: justify;">Saya adalah seorang pengembang yang fokus pada solusi Sistem Pendukung Keputusan, Sistem Informasi, Data Mining, CRM, SCM dan pengembangan model aplikasi. Saya senang bereksplorasi dengan logika data dan teknologi web.</p>
+            <p class="justify">
+                Saya adalah seorang perancang dan pengembang yang fokus pada solusi Sistem Pendukung Keputusan, Sistem Informasi, Data Mining, CRM, SCM, dan pengembangan model aplikasi. Saya senang bereksplorasi dengan logika data, otomatisasi alur kerja, serta teknologi web.
+            </p>
         </section>
 
         <section id="skills">
             <h2>Keahlian</h2>
-            <ul>
-                <li>JavaScript, PHP, Python</li>
-                <li>HTML, CSS, Bootstrap, Tailwind CSS</li>
-                <li>Database Management</li>
-                <li>Data Analysis</li>
-                <li>Data Analysis (Excel/Google Sheets Expert)</li>
+            <div class="skill-groups">
+                <div class="skill-group">
+                    <h3>Bahasa &amp; Web</h3>
+                    <div class="tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Framework &amp; UI</h3>
+                    <div class="tags">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">CodeIgniter</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">Bootstrap</span>
+                        <span class="tag">Tailwind CSS</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Database, Data &amp; Tools</h3>
+                    <div class="tags">
+                        <span class="tag">MySQL / MariaDB</span>
+                        <span class="tag">Excel &amp; Google Sheets</span>
+                        <span class="tag">Google Apps Script</span>
+                        <span class="tag">Git &amp; GitHub</span>
+                        <span class="tag">WordPress</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Proyek Unggulan</h2>
+            <div class="project-list">
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3>CBT ExamGuard</h3>
+                        <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer">Repo</a>
+                    </div>
+                    <p>Aplikasi ujian berbasis komputer dengan dukungan parsing persamaan matematika dan pengelolaan paket soal.</p>
+                    <div class="tags">
+                        <span class="tag">Laravel</span>
+                        <span class="tag">Web App</span>
+                        <span class="tag">MathJax</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3>Sembako Servqual</h3>
+                        <a href="https://github.com/leoirawaldi/sembako-servqual" target="_blank" rel="noopener noreferrer">Repo</a>
+                    </div>
+                    <p>Evaluasi kepuasan pelanggan berbasis metode Service Quality untuk menghitung gap ekspektasi dan persepsi.</p>
+                    <div class="tags">
+                        <span class="tag">CRM</span>
+                        <span class="tag">Data Analysis</span>
+                        <span class="tag">Web</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3>Adamsyah &amp; Associaties</h3>
+                        <a href="https://adamsyahassociates.id/" target="_blank" rel="noopener noreferrer">Site</a>
+                    </div>
+                    <p>Law Firm ADAMSYAH & ASSOCIATES lembaga hukum, mulai dari perorangan maupun Badan Hukum baik Instansi maupun Swasta.</p>
+                    <div class="tags">
+                        <span class="tag">WordPress</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="background">
+            <h2>Latar Belakang</h2>
+            <ul class="timeline">
+                <li>
+                    <strong>Sistem Informasi</strong>
+                    <span>Fokus pada rekayasa sistem informasi, analisis data, perancangan dan pengembangan aplikasi web.</span>
+                </li>
+                <li>
+                    <strong>Pengembangan Web &amp; Otomatisasi</strong>
+                    <span>Membangun aplikasi CRUD, integrasi pembayaran/pengiriman, serta Apps Script otomatisasi Sheets/PDF.</span>
+                </li>
             </ul>
         </section>
 
+        <section id="contact">
+            <h2>Kontak</h2>
+            <p class="contact-note" id="copy-feedback" aria-live="polite"></p>
+            <div class="contact-links">
+                <a href="mailto:leoirawaldi02@gmail.com">leoirawaldi02@gmail.com</a>
+                <span>•</span>
+                <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </section>
+
         <footer>
-            <a href="mailto:leoirawaldi02@gmail.com">Email</a> | 
-            <a href="https://github.com/leoirawaldi">GitHub</a>
+            <p>&copy; 2026 Leo Irawaldi</p>
         </footer>
     </div>
+
 </body>
 </html>
