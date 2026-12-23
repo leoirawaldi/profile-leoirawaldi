@@ -3,63 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leo Irawaldi — Profil & Portofolio</title>
+    <title>Leo Irawaldi — Profil &amp; Portofolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
+        <button type="button" class="btn theme-toggle" id="theme-toggle">Mode gelap</button>
         <header>
-            <div class="profile-pic" role="img" aria-label="Foto profil Leo Irawaldi"></div>
-            <h1>Leo Irawaldi</h1>
-            <p class="role"><span>Web Developer</span> | Systems &amp; Data Enthusiast</p>
-            <p class="status">Terbuka untuk proyek web, sistem informasi, dan kolaborasi</p>
-
-            <div class="cta-group">
-                <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
-                <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+            <img class="profile-pic" src="profile.jpg" alt="Foto profil Leo Irawaldi" width="168" height="168">
+            <div>
+                <h1>Leo Irawaldi</h1>
+                <p class="role">Web Developer | Systems &amp; Data Enthusiast</p>
+                <p class="status">Web, Sistem Informasi, dan Kolaborasi</p>
+                <p class="print-only">leoirawaldi02@gmail.com<br>github.com/leoirawaldi<br>linkedin.com/in/leo-irawaldi-506b29293</p>
+                <div class="cta-group">
+                    <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                    <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer" class="btn"><img src="icons/github.svg" alt="" width="18" height="18">GitHub</a>
+                    <a href="https://www.linkedin.com/in/leo-irawaldi-506b29293/" target="_blank" rel="noopener noreferrer" class="btn"><img src="icons/linkedin.svg" alt="" width="18" height="18">LinkedIn</a>
+                    <button type="button" class="btn" onclick="window.print()">Ekspor PDF (CV)</button>
+                </div>
             </div>
         </header>
 
         <section id="bio">
             <h2>Tentang Saya</h2>
-            <p class="justify">
-                Saya adalah seorang perancang dan pengembang yang fokus pada solusi Sistem Pendukung Keputusan, Sistem Informasi, Data Mining, CRM, SCM, dan pengembangan model aplikasi. Saya senang bereksplorasi dengan logika data, otomatisasi alur kerja, serta teknologi web.
-            </p>
+            <p>Saya adalah seorang perancang dan pengembang yang fokus pada solusi Sistem Pendukung Keputusan, Sistem Informasi, Data Mining, CRM, SCM, dan pengembangan model aplikasi. Saya senang bereksplorasi dengan logika data, otomatisasi alur kerja, serta teknologi web.</p>
         </section>
 
         <section id="skills">
             <h2>Keahlian</h2>
-            <div class="skill-groups">
-                <div class="skill-group">
-                    <h3>Bahasa &amp; Web</h3>
-                    <div class="tags">
-                        <span class="tag">PHP</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">HTML5</span>
-                        <span class="tag">CSS3</span>
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <h3>Framework &amp; UI</h3>
-                    <div class="tags">
-                        <span class="tag">Laravel</span>
-                        <span class="tag">CodeIgniter</span>
-                        <span class="tag">Flask</span>
-                        <span class="tag">Bootstrap</span>
-                        <span class="tag">Tailwind CSS</span>
-                    </div>
-                </div>
-                <div class="skill-group">
-                    <h3>Database, Data &amp; Tools</h3>
-                    <div class="tags">
-                        <span class="tag">MySQL / MariaDB</span>
-                        <span class="tag">Excel &amp; Google Sheets</span>
-                        <span class="tag">Google Apps Script</span>
-                        <span class="tag">Git &amp; GitHub</span>
-                        <span class="tag">WordPress</span>
-                    </div>
-                </div>
+            <div class="skill-group">
+                <h3>Bahasa &amp; Web</h3>
+                <ul class="skill-list">
+                    <li><span class="logos"><img src="icons/php.svg" alt="" width="32" height="32"></span><span>PHP</span></li>
+                    <li><span class="logos"><img src="icons/javascript.svg" alt="" width="32" height="32"></span><span>JavaScript</span></li>
+                    <li><span class="logos"><img src="icons/python.svg" alt="" width="32" height="32"></span><span>Python</span></li>
+                    <li><span class="logos"><img src="icons/html5.svg" alt="" width="32" height="32"></span><span>HTML5</span></li>
+                    <li><span class="logos"><img src="icons/css3.svg" alt="" width="32" height="32"></span><span>CSS3</span></li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Framework &amp; UI</h3>
+                <ul class="skill-list">
+                    <li><span class="logos"><img src="icons/laravel.svg" alt="" width="32" height="32"></span><span>Laravel</span></li>
+                    <li><span class="logos"><img src="icons/codeigniter.svg" alt="" width="32" height="32"></span><span>CodeIgniter</span></li>
+                    <li><span class="logos"><img src="icons/flask.svg" alt="" width="32" height="32"></span><span>Flask</span></li>
+                    <li><span class="logos"><img src="icons/bootstrap.svg" alt="" width="32" height="32"></span><span>Bootstrap</span></li>
+                    <li><span class="logos"><img src="icons/tailwindcss.svg" alt="" width="32" height="32"></span><span>Tailwind CSS</span></li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Database, Data &amp; Tools</h3>
+                <ul class="skill-list">
+                    <li><span class="logos"><img src="icons/mysql.svg" alt="" width="32" height="32"></span><span>MySQL</span></li>
+                    <li><span class="logos"><img src="icons/mariadb.svg" alt="" width="32" height="32"></span><span>MariaDB</span></li>
+                    <li><span class="logos"><img src="icons/excel.svg" alt="" width="32" height="32"></span><span>Excel</span></li>
+                    <li><span class="logos"><img src="icons/googlesheets.svg" alt="" width="32" height="32"></span><span>Google Sheets</span></li>
+                    <li><span class="logos"><img src="icons/googleappsscript.svg" alt="" width="32" height="32"></span><span>Apps Script</span></li>
+                    <li><span class="logos"><img src="icons/git.svg" alt="" width="32" height="32"></span><span>Git</span></li>
+                    <li><span class="logos"><img src="icons/github.svg" alt="" width="32" height="32"></span><span>GitHub</span></li>
+                    <li><span class="logos"><img src="icons/wordpress.svg" alt="" width="32" height="32"></span><span>WordPress</span></li>
+                </ul>
             </div>
         </section>
 
@@ -72,36 +76,35 @@
                         <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer">Repo</a>
                     </div>
                     <p>Aplikasi ujian berbasis komputer dengan dukungan parsing persamaan matematika dan pengelolaan paket soal.</p>
-                    <div class="tags">
-                        <span class="tag">Laravel</span>
-                        <span class="tag">Web App</span>
-                        <span class="tag">MathJax</span>
-                    </div>
+                    <div class="tags"><span class="tag">Laravel</span><span class="tag">Web App</span><span class="tag">MathJax</span></div>
+                    <button type="button" class="btn btn-shot" data-shots="cbt">Lihat</button>
                 </article>
-
                 <article class="project-card">
                     <div class="project-head">
                         <h3>Sembako Servqual</h3>
                         <a href="https://github.com/leoirawaldi/sembako-servqual" target="_blank" rel="noopener noreferrer">Repo</a>
                     </div>
                     <p>Evaluasi kepuasan pelanggan berbasis metode Service Quality untuk menghitung gap ekspektasi dan persepsi.</p>
-                    <div class="tags">
-                        <span class="tag">CRM</span>
-                        <span class="tag">Data Analysis</span>
-                        <span class="tag">Web</span>
-                    </div>
+                    <div class="tags"><span class="tag">CRM</span><span class="tag">Data Analysis</span><span class="tag">Web</span></div>
+                    <button type="button" class="btn btn-shot" data-shots="servqual">Lihat</button>
                 </article>
-
                 <article class="project-card">
                     <div class="project-head">
                         <h3>Adamsyah &amp; Associaties</h3>
                         <a href="https://adamsyahassociates.id/" target="_blank" rel="noopener noreferrer">Site</a>
                     </div>
-                    <p>Law Firm ADAMSYAH & ASSOCIATES lembaga hukum, mulai dari perorangan maupun Badan Hukum baik Instansi maupun Swasta.</p>
-                    <div class="tags">
-                        <span class="tag">WordPress</span>
-                        <span class="tag">MySQL</span>
+                    <p>Law Firm ADAMSYAH &amp; ASSOCIATES lembaga hukum, mulai dari perorangan maupun Badan Hukum baik Instansi maupun Swasta.</p>
+                    <div class="tags"><span class="tag">WordPress</span><span class="tag">MySQL</span></div>
+                    <button type="button" class="btn btn-shot" data-shots="adamsyah">Lihat</button>
+                </article>
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3>Keuangan Kash</h3>
+                        <a href="https://github.com/leoirawaldi/laporan_keuangan" target="_blank" rel="noopener noreferrer">Repo</a>
                     </div>
+                    <p>Sistem Laporan keuangan untuk pengelolaan data pemasukan dan pengeluaran instansi ataupun lembaga.</p>
+                    <div class="tags"><span class="tag">Google Apps Script</span><span class="tag">Excel &amp; Google Sheets</span></div>
+                    <button type="button" class="btn btn-shot" data-shots="keuangan">Lihat</button>
                 </article>
             </div>
         </section>
@@ -109,31 +112,71 @@
         <section id="background">
             <h2>Latar Belakang</h2>
             <ul class="timeline">
-                <li>
-                    <strong>Sistem Informasi</strong>
-                    <span>Fokus pada rekayasa sistem informasi, analisis data, perancangan dan pengembangan aplikasi web.</span>
-                </li>
-                <li>
-                    <strong>Pengembangan Web &amp; Otomatisasi</strong>
-                    <span>Membangun aplikasi CRUD, integrasi pembayaran/pengiriman, serta Apps Script otomatisasi Sheets/PDF.</span>
-                </li>
+                <li><strong>Sistem Informasi</strong><span>Fokus pada rekayasa sistem informasi, analisis data, perancangan dan pengembangan aplikasi web.</span></li>
+                <li><strong>Pengembangan Web &amp; Otomatisasi</strong><span>Membangun aplikasi CRUD, integrasi pembayaran/pengiriman, serta Apps Script otomatisasi Sheets/PDF.</span></li>
             </ul>
         </section>
 
         <section id="contact">
             <h2>Kontak</h2>
-            <p class="contact-note" id="copy-feedback" aria-live="polite"></p>
             <div class="contact-links">
                 <a href="mailto:leoirawaldi02@gmail.com">leoirawaldi02@gmail.com</a>
-                <span>•</span>
                 <a href="https://github.com/leoirawaldi" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/leo-irawaldi-506b29293/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
         </section>
 
-        <footer>
-            <p>&copy; 2026 Leo Irawaldi</p>
-        </footer>
+        <footer><p>&copy; 2026 Leo Irawaldi</p></footer>
     </div>
+    <dialog id="shot-dialog" aria-labelledby="shot-title">
+        <div class="shot-head">
+            <h3 id="shot-title"></h3>
+            <button type="button" class="btn" id="shot-close">Tutup</button>
+        </div>
+        <div id="shot-list"></div>
+    </dialog>
 
+    <script>
+        const dialog = document.getElementById('shot-dialog');
+        const list = document.getElementById('shot-list');
+        document.querySelectorAll('.btn-shot').forEach((button) => {
+            button.addEventListener('click', () => {
+                const title = button.closest('article').querySelector('h3').textContent;
+                const slug = button.dataset.shots;
+                document.getElementById('shot-title').textContent = title;
+                list.replaceChildren();
+                // muat screenshots/slug-1.jpg, slug-2.jpg, dst. sampai berkas tidak ditemukan
+                const load = (i) => {
+                    const img = new Image();
+                    img.alt = `Screenshot ${title} ${i}`;
+                    img.onload = () => load(i + 1);
+                    img.onerror = () => {
+                        img.remove();
+                        if (i === 1) list.textContent = 'Screenshot belum tersedia.';
+                    };
+                    img.src = `screenshots/${slug}-${i}.jpg`;
+                    list.append(img);
+                };
+                load(1);
+                dialog.showModal();
+            });
+        });
+        document.getElementById('shot-close').addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+    </script>
+
+    <script>
+        const root = document.documentElement;
+        const toggle = document.getElementById('theme-toggle');
+        function setTheme(theme) {
+            root.dataset.theme = theme;
+            toggle.textContent = theme === 'dark' ? 'Mode terang' : 'Mode gelap';
+            try { localStorage.setItem('theme', theme); } catch (e) {}
+        }
+        let saved = 'light';
+        try { saved = localStorage.getItem('theme') || 'light'; } catch (e) {}
+        setTheme(saved);
+        toggle.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+    </script>
 </body>
 </html>
